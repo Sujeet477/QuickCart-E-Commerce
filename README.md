@@ -1,69 +1,81 @@
-# QuickCart - A simple eCommerce website
+# QuickCart E-Commerce
 
-QuickCart is an open-source **Next.js eCommerce frontend** project.  
-It provides a modern, fast and customizable shopping UI.  
-This repo is **frontend only** – contributors can improve the design, add new pages, animations and more.
-
----
+QuickCart is a full-stack eCommerce web application developed by **Sujeet Kumar** using Next.js, MongoDB, Clerk Authentication, and Inngest. The platform provides a seamless online shopping experience with secure authentication, product browsing, cart management, and order processing.
 
 ## Features
 
--   Built with **Next.js + Tailwind CSS**
--   Responsive design
--   Reusable components
--   Customizable layouts and colors
--   Open for contributions (UI/UX, animations, themes, layouts etc.)
+* Secure user authentication with Clerk
+* Browse and explore products
+* Add and manage items in the shopping cart
+* Place and track orders
+* Responsive and modern user interface
+* MongoDB database integration
+* Event-driven workflows using Inngest
 
----
+## Tech Stack
 
-## Getting Started
+* Next.js
+* React.js
+* MongoDB
+* Clerk Authentication
+* Inngest
+* Tailwind CSS
+* JavaScript
 
-1. Clone the repo
+## Project Structure
 
-    ```bash
-    git clone https://github.com/GreatStackDev/QuickCart.git
-    cd QuickCart
-    ```
+```text
+app/           - Application routes and pages
+components/    - Reusable UI components
+assets/        - Static assets and images
+config/        - Configuration files
+context/       - Global state management
+models/        - Database models
+lib/           - Utility functions
+```
 
-2. Install dependencies
+## Installation
 
-    ```bash
-    npm install
-    ```
+Clone the repository:
 
-3. Run locally
+```bash
+git clone https://github.com/Sujeet477/QuickCart-E-Commerce.git
+cd QuickCart-E-Commerce
+```
 
-    ```bash
-    npm run dev
-    ```
+Install dependencies:
 
----
+```bash
+npm install
+```
 
-## Contributing
+Create a `.env` file and add the required environment variables.
 
-We welcome all kinds of contributions! You can:
+Run the development server:
 
-- Create new pages
-- Improve layouts
-- Add animations and transitions
-- Enhance responsiveness
-- Refactor components
-- Suggest new UI/UX ideas
-- Add themes or color variations
-- Introduce accessibility improvements
-- Add filtering/search features
-- Improve documentation
+```bash
+npm run dev
+```
 
-Check out [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
+Open `http://localhost:3000` in your browser.
 
----
+## Learning Outcomes
+
+Through this project, I gained hands-on experience in:
+
+* Building full-stack applications with Next.js
+* User authentication and authorization
+* Database integration with MongoDB
+* State management in React
+* Event-driven architecture using Inngest
+* Creating responsive user interfaces with Tailwind CSS
+
+## Author
+
+**Sujeet Kumar**
+
+GitHub: https://github.com/Sujeet477
 
 ## License
 
-This project is licensed under the **MIT License**.
-
----
-
-## 🌟 Contributors
-
-Thanks to everyone who contributes to **QuickCart**!
+This project is licensed under the MIT License.
